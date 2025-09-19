@@ -1,16 +1,16 @@
 import { Component, NgModule } from '@angular/core';
 import { LegacyModule } from '../legacy/legacy1'
-import { LegacyModule as LegacyModule2 } from '../legacy/legacy2'
+import { Legacy2Module } from '../legacy/legacy2'
 
 @Component({
   selector: 'foo',
-  template: '<legacy1 /> <legacy2 />',
+  template: '<legacy1 />',
   standalone: false
 })
 export class FooComponent {}
 
 @NgModule({
-  imports: [LegacyModule, LegacyModule2],
+  imports: [LegacyModule, Legacy2Module],
   declarations: [FooComponent],
   exports: [FooComponent]
 })

@@ -5,10 +5,10 @@ import { Component, NgModule } from '@angular/core';
   template: 'legacy2',
   standalone: false
 })
-export class LegacyComponent {}
+export class Legacy2Component {}
 
 @NgModule({
-  declarations: [LegacyComponent],
-  exports: [LegacyComponent]
+  declarations: [Legacy2Component],
+  exports: [Legacy2Component]
 })
-export class LegacyModule {}
+export class Legacy2Module {}
